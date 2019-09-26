@@ -1,5 +1,7 @@
 # Introducción
 
+# Marco Teorico
+
 # Objetivos 
 
 # Algoritmos
